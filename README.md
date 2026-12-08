@@ -27,7 +27,7 @@ Dieses Repository enthält den klickbaren Prototyp dazu. Er ist eine einzige HTM
 
 <br>
 
-<img src=".github/assets/rueckblick.webp" alt="Vier Folien des Treue-Rückblicks im Stil von Spotify Wrapped" width="100%">
+<img src=".github/assets/rueckblick.webp" alt="Der Treue-Rückblick animiert: alle 13 Folien aus dem Prototyp, mit Ratefrage, aufgedeckter Sammelkarte und Jahresvergleich" width="100%">
 
 <br>
 
